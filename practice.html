@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика — ЭУМК по математике</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <a href="index.html" class="header-brand">
+                    <img src="img/logo.png" alt="Логотип" class="logo">
+                    <div class="subject-titles">
+                        <span class="eyebrow-badge">ЭУМК</span>
+                        <div class="subject-title">Математика в профессиональной деятельности</div>
+                        <div class="subject-subtitle">Электронный учебно-методический комплекс</div>
+                    </div>
+                </a>
+
+                <div class="header-actions">
+                    <button id="theme-toggle" class="icon-btn" type="button" title="Сменить тему">
+                        <span class="theme-icon">☾</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" title="Меню навигации">☰</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="header-nav-wrapper" class="header-nav-wrapper">
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="theory.html" class="nav-link">Теоретический раздел</a>
+                <a href="practice.html" class="nav-link active">Практический раздел</a>
+                <a href="control.html" class="nav-link">Раздел контроля</a>
+                <a href="auxiliary.html" class="nav-link">Вспомогательный раздел</a>
+            </nav>
+        </div>
+        <div class="header-accent-bar"></div>
+    </header>
+
+    <main class="section-main">
+        <button id="toggle-sidebar-btn" class="toggle-sidebar-btn" type="button">
+            <span>◀</span>
+            <span>Список</span>
+        </button>
+
+        <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+        <div class="layout-with-sidebar">
+            <aside class="sidebar">
+                <div class="sidebar-header-top">
+                    <h2 class="sidebar-title">Практический раздел</h2>
+                    <button id="close-sidebar-btn" class="sidebar-back-icon" type="button" title="Свернуть меню">←</button>
+                </div>
+
+                <div class="sidebar-search-box">
+                    <input id="practice-search" class="sidebar-search-input" type="search" placeholder="Поиск занятия...">
+                </div>
+
+                <ul class="sidebar-list" id="practice-menu">
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-1">
+                            <span class="item-badge">1</span>
+                            <span>Введение в курс математики</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-1-1" class="subtopic-link" data-target="practice-1-1">ПЗ №1. Разложение многочленов на множители</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-2">
+                            <span class="item-badge">2</span>
+                            <span>Комплексные числа</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-2-1" class="subtopic-link" data-target="practice-2-1">ПЗ №2. Выполнение действий над комплексными числами в алгебраической форме</a></li>
+                            <li><a href="#practice-2-2" class="subtopic-link" data-target="practice-2-2">ПЗ №3. Выполнение действий над комплексными числами в тригонометрической и показательной формах</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-3">
+                            <span class="item-badge">3</span>
+                            <span>Линейная алгебра</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-3-1" class="subtopic-link" data-target="practice-3-1">ПЗ №4. Действия над матрицами</a></li>
+                            <li><a href="#practice-3-2" class="subtopic-link" data-target="practice-3-2">ПЗ №5. Выполнение элементарных преобразований матриц</a></li>
+                            <li><a href="#practice-3-3" class="subtopic-link" data-target="practice-3-3">ПЗ №6. Вычисление определителей</a></li>
+                            <li><a href="#practice-3-4" class="subtopic-link" data-target="practice-3-4">ПЗ №7. Нахождение обратной матрицы. Решение матричных уравнений</a></li>
+                            <li><a href="#practice-3-5" class="subtopic-link" data-target="practice-3-5">ПЗ №8. Решение систем линейных алгебраических уравнений по формулам Крамера, методом обратной матрицы</a></li>
+                            <li><a href="#practice-3-6" class="subtopic-link" data-target="practice-3-6">ПЗ №9. Решение систем линейных алгебраических уравнений методом Гаусса</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-4">
+                            <span class="item-badge">4</span>
+                            <span>Векторная алгебра</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-4-1" class="subtopic-link" data-target="practice-4-1">ПЗ №10. Выполнение линейных операций над векторами</a></li>
+                            <li><a href="#practice-4-2" class="subtopic-link" data-target="practice-4-2">ПЗ №11. Скалярное произведение векторов. Решение задач</a></li>
+                            <li><a href="#practice-4-3" class="subtopic-link" data-target="practice-4-3">ПЗ №12. Векторное произведение векторов. Решение задач</a></li>
+                            <li><a href="#practice-4-4" class="subtopic-link" data-target="practice-4-4">ПЗ №13. Смешанное произведение векторов. Решение задач</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-5">
+                            <span class="item-badge">5</span>
+                            <span>Аналитическая геометрия</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-5-1" class="subtopic-link" data-target="practice-5-1">ПЗ №14. Прямая на плоскости. Решение задач</a></li>
+                            <li><a href="#practice-5-2" class="subtopic-link" data-target="practice-5-2">ПЗ №15. Эллипс. Решение задач</a></li>
+                            <li><a href="#practice-5-3" class="subtopic-link" data-target="practice-5-3">ПЗ №16. Гипербола. Решение задач</a></li>
+                            <li><a href="#practice-5-4" class="subtopic-link" data-target="practice-5-4">ПЗ №17. Парабола. Решение задач</a></li>
+                            <li><a href="#practice-5-5" class="subtopic-link" data-target="practice-5-5">ПЗ №18. Плоскость в пространстве. Решение задач</a></li>
+                            <li><a href="#practice-5-6" class="subtopic-link" data-target="practice-5-6">ПЗ №19. Прямая в пространстве. Решение задач</a></li>
+                            <li><a href="#practice-5-7" class="subtopic-link" data-target="practice-5-7">ПЗ №20. Решение задач на взаимное расположение прямой и плоскости в пространстве</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-6">
+                            <span class="item-badge">6</span>
+                            <span>Функция. Предел последовательности и предел функции. Непрерывность функции</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-6-1" class="subtopic-link" data-target="practice-6-1">ПЗ №21. Вычисление пределов последовательности</a></li>
+                            <li><a href="#practice-6-2" class="subtopic-link" data-target="practice-6-2">ПЗ №22. Вычисление пределов функций</a></li>
+                            <li><a href="#practice-6-3" class="subtopic-link" data-target="practice-6-3">ПЗ №23. Вычисление пределов с помощью замечательных пределов</a></li>
+                            <li><a href="#practice-6-4" class="subtopic-link" data-target="practice-6-4">ПЗ №24. Исследование функции на непрерывность</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-7">
+                            <span class="item-badge">7</span>
+                            <span>Дифференциальное исчисление функций одной переменной</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-7-1" class="subtopic-link" data-target="practice-7-1">ПЗ №25. Нахождение производной сложной функции</a></li>
+                            <li><a href="#practice-7-2" class="subtopic-link" data-target="practice-7-2">ПЗ №26. Нахождение производной функций</a></li>
+                            <li><a href="#practice-7-3" class="subtopic-link" data-target="practice-7-3">ПЗ №27. Нахождение производной высших порядков, дифференциала функции</a></li>
+                            <li><a href="#practice-7-4" class="subtopic-link" data-target="practice-7-4">ПЗ №28. Исследование функции и построение графика</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-8">
+                            <span class="item-badge">8</span>
+                            <span>Функции многих переменных</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-8-1" class="subtopic-link" data-target="practice-8-1">ПЗ №29. Вычисление частных производных и дифференциала функции многих переменных</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-9">
+                            <span class="item-badge">9</span>
+                            <span>Неопределенный интеграл</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-9-1" class="subtopic-link" data-target="practice-9-1">ПЗ №30. Нахождение неопределенного интеграла с помощью свойств и таблицы неопределенных интегралов</a></li>
+                            <li><a href="#practice-9-2" class="subtopic-link" data-target="practice-9-2">ПЗ №31. Нахождение неопределенного интеграла методами поднесения под знак дифференциала, замены переменной</a></li>
+                            <li><a href="#practice-9-3" class="subtopic-link" data-target="practice-9-3">ПЗ №32. Нахождение неопределенного интеграла методом интегрирования по частям</a></li>
+                            <li><a href="#practice-9-4" class="subtopic-link" data-target="practice-9-4">ПЗ №33. Нахождение интегралов рациональных функций</a></li>
+                            <li><a href="#practice-9-5" class="subtopic-link" data-target="practice-9-5">ПЗ №34. Нахождение интегралов тригонометрических функций</a></li>
+                            <li><a href="#practice-9-6" class="subtopic-link" data-target="practice-9-6">ПЗ №35. Нахождение интегралов иррациональных функций</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-10">
+                            <span class="item-badge">10</span>
+                            <span>Определенный интеграл</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-10-1" class="subtopic-link" data-target="practice-10-1">ПЗ №36. Вычисление определенного интеграла</a></li>
+                            <li><a href="#practice-10-2" class="subtopic-link" data-target="practice-10-2">ПЗ №37. Применение определенного интеграла для решения геометрических задач</a></li>
+                            <li><a href="#practice-10-3" class="subtopic-link" data-target="practice-10-3">ПЗ №38. Нахождение несобственных интегралов</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-11">
+                            <span class="item-badge">11</span>
+                            <span>Дифференциальные уравнения</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-11-1" class="subtopic-link" data-target="practice-11-1">ПЗ №39. Решение дифференциальных уравнений с разделяющимися переменными</a></li>
+                            <li><a href="#practice-11-2" class="subtopic-link" data-target="practice-11-2">ПЗ №40. Решение однородных уравнений первого порядка</a></li>
+                            <li><a href="#practice-11-3" class="subtopic-link" data-target="practice-11-3">ПЗ №41. Решение линейных дифференциальных уравнений первого порядка, уравнение Бернулли</a></li>
+                            <li><a href="#practice-11-4" class="subtopic-link" data-target="practice-11-4">ПЗ №42. Решение дифференциальных уравнений, допускающих понижение порядка</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-12">
+                            <span class="item-badge">12</span>
+                            <span>Ряды</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-12-1" class="subtopic-link" data-target="practice-12-1">ПЗ №43. Исследование на сходимость знакоположительных числовых рядов с помощью признаков сравнения</a></li>
+                            <li><a href="#practice-12-2" class="subtopic-link" data-target="practice-12-2">ПЗ №44. Исследование на сходимость знакоположительных числовых рядов с помощью признаков Д’Аламбера и Коши</a></li>
+                            <li><a href="#practice-12-3" class="subtopic-link" data-target="practice-12-3">ПЗ №45. Исследование на сходимость знакочередующихся числовых рядов</a></li>
+                            <li><a href="#practice-12-4" class="subtopic-link" data-target="practice-12-4">ПЗ №46. Определение интервала и области сходимости функционального и степенного рядов</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-subtopics">
+                        <a href="#" class="menu-link" data-target="practice-13">
+                            <span class="item-badge">13</span>
+                            <span>Графы</span>
+                            <span class="subtopic-arrow" aria-hidden="true">▾</span>
+                        </a>
+                        <ul class="subtopic-list">
+                            <li><a href="#practice-13-1" class="subtopic-link" data-target="practice-13-1">ПЗ №47. Использование графов в решении задач</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </aside>
+
+            <div class="content-wrapper">
+                <div class="content-area" id="practice-content">
+                    <div id="empty-state" class="empty-state">
+                        <h1 class="empty-state-title">Практический раздел</h1>
+                        <p class="empty-state-text">Раскройте нужный раздел в списке слева и выберите занятие, чтобы открыть документ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button id="mobile-list-fab" class="mobile-list-fab" type="button">Список</button>
+    </main>
+
+    <footer>
+        <p>Преподаватель: Бурназова Юлия Сергеевна</p>
+        <p>Пинский государственный колледж техники и технологий</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контроль — ЭУМК по математике</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="header-top-inner">
+                <a href="index.html" class="header-brand">
+                    <img src="img/logo.png" alt="Логотип" class="logo">
+                    <div class="subject-titles">
+                        <span class="eyebrow-badge">ЭУМК</span>
+                        <div class="subject-title">Математика в профессиональной деятельности</div>
+                        <div class="subject-subtitle">Электронный учебно-методический комплекс</div>
+                    </div>
+                </a>
+
+                <div class="header-actions">
+                    <button id="theme-toggle" class="icon-btn" type="button" title="Сменить тему">
+                        <span class="theme-icon">☾</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" title="Меню навигации">☰</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="header-nav-wrapper" class="header-nav-wrapper">
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="theory.html" class="nav-link">Теоретический раздел</a>
+                <a href="practice.html" class="nav-link">Практический раздел</a>
+                <a href="control.html" class="nav-link active">Раздел контроля</a>
+                <a href="auxiliary.html" class="nav-link">Вспомогательный раздел</a>
+            </nav>
+        </div>
+        <div class="header-accent-bar"></div>
+    </header>
+
+    <main class="section-main">
+        <button id="toggle-sidebar-btn" class="toggle-sidebar-btn" type="button">
+            <span>◀</span>
+            <span>Список</span>
+        </button>
+
+        <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+        <div class="layout-with-sidebar">
+            <aside class="sidebar">
+                <div class="sidebar-header-top">
+                    <h2 class="sidebar-title">Раздел контроля</h2>
+                    <button id="close-sidebar-btn" class="sidebar-back-icon" type="button" title="Свернуть меню">←</button>
+                </div>
+
+                <div class="sidebar-search-box">
+                    <input id="control-search" class="sidebar-search-input" type="search" placeholder="Поиск контрольного списка...">
+                </div>
+
+                <ul class="sidebar-list" id="control-menu">
+                    <li><a href="#" class="menu-link" data-target="control-1"><span class="item-badge">1</span><span>Перечень вопросов для обязательной контрольной работы №1</span></a></li>
+                    <li><a href="#" class="menu-link" data-target="control-2"><span class="item-badge">2</span><span>Перечень вопросов для обязательной контрольной работы №2</span></a></li>
+                    <li><a href="#" class="menu-link" data-target="control-3"><span class="item-badge">3</span><span>Перечень теоретических вопросов к экзамену</span></a></li>
+                </ul>
+            </aside>
+
+            <div class="content-wrapper">
+                <div class="content-area">
+                    <div id="empty-state" class="empty-state">
+                        <h1 class="empty-state-title">Контроль знаний</h1>
+                        <p class="empty-state-text">Выберите перечень вопросов в списке слева, чтобы открыть материалы для подготовки к контрольным работам или экзамену.</p>
+                    </div>
+
+                    <div class="task-block doc-viewer-block" id="control-1" data-doc-key="control-1" data-doc-title="Перечень вопросов для обязательной контрольной работы №1"></div>
+                    <div class="task-block doc-viewer-block" id="control-2" data-doc-key="control-2" data-doc-title="Перечень вопросов для обязательной контрольной работы №2"></div>
+                    <div class="task-block doc-viewer-block" id="control-3" data-doc-key="control-3" data-doc-title="Перечень теоретических вопросов к экзамену"></div>
+                </div>
+            </div>
+        </div>
+
+        <button id="mobile-list-fab" class="mobile-list-fab" type="button">Список</button>
+    </main>
+
+    <footer>
+        <p>Преподаватель: Бурназова Юлия Сергеевна</p>
+        <p>Пинский государственный колледж техники и технологий</p>
+    </footer>
+
+</body>
+</html>
